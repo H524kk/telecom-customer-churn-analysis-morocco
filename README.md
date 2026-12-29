@@ -87,26 +87,22 @@ These patterns are descriptive. They do not establish that contract duration, in
 
 ### 1. Customer Churn Overview
 
+![Customer Churn Overview](screenshots/churn_overview.png)
+
 - Customer exposure, active customers, churned customers and observed churn share.
 - Churn by contract type and internet plan.
 - Monthly churn rate and recorded cancellation reasons.
 - Interactive filters for year, city and contract type.
 
-<!-- After uploading the first dashboard screenshot, uncomment this line:
-![Customer Churn Overview](screenshots/churn_overview.png)
--->
-
 ### 2. Revenue & Collections
+
+![Revenue and Collections](screenshots/revenue_collections.png)
 
 - Total billed, total collected, collection rate and outstanding amount.
 - Billed vs. collected by contract type.
 - Outstanding balance by internet plan.
 - Monthly billing and collection trends.
 - Invoice payment status.
-
-<!-- After uploading the second dashboard screenshot, uncomment this line:
-![Revenue and Collections](screenshots/revenue_collections.png)
--->
 
 ### 3. Interactive web edition
 
