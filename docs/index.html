@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f5f9">
+  <meta name="description" content="Interactive analysis of synthetic telecom customer churn, billing and collections in Morocco, 2024–2025.">
+  <title>Telecom Churn Analytics | Morocco 2024–2025</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><div><strong>Telecom analytics</strong><span>Morocco · 2024–2025</span></div></div>
+      <span class="dataset-tag">Synthetic portfolio dataset</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="heading">
+      <div>
+        <h1 id="page-title">Customer churn overview</h1>
+        <p id="page-description">Explore customer movement, retention patterns and recorded reasons for cancellation.</p>
+      </div>
+      <button id="export" class="button secondary" type="button">Export CSV</button>
+    </section>
+    <nav class="tabs" aria-label="Report sections" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="report" data-tab="churn" class="tab active" type="button">Customer churn</button>
+      <button role="tab" aria-selected="false" aria-controls="report" data-tab="revenue" class="tab" type="button">Revenue &amp; collections</button>
+    </nav>
+    <section class="filters" aria-label="Report filters">
+      <div class="field"><label for="year">Year</label><select id="year"></select></div>
+      <div class="field"><label for="city">City</label><select id="city"></select></div>
+      <div class="field"><label for="contract">Contract type</label><select id="contract"></select></div>
+      <div class="field"><label for="plan">Internet plan</label><select id="plan"></select></div>
+      <button class="button reset" id="reset" type="button">Reset filters</button>
+    </section>
+    <p class="context" id="context" aria-live="polite"></p>
+    <section id="report" role="tabpanel" tabindex="0" aria-label="Interactive dashboard">
+      <div id="kpis" class="kpi-grid" aria-live="polite"></div>
+      <div id="insight" class="insight"></div>
+      <div id="charts" class="charts"></div>
+      <div id="extra" class="extra"></div>
+    </section>
+    <details class="methodology">
+      <summary>Data and metric definitions</summary>
+      <div class="methods-grid">
+        <div><h3>Data source</h3><p>Synthetic subscriptions, invoices and cancellation events, modeled as a fictional telecom business in Morocco. The web dashboard contains aggregated records only. The original project uses SQL Server, Power Query, DAX and Power BI.</p></div>
+        <div><h3>Customer measures</h3><p>Customers exposed are active at the start of the selected period plus new subscriptions started during that period. Observed churn share divides cancellations by exposed customers. Monthly churn rate counts cancellations from the opening active population, divided by that population.</p></div>
+        <div><h3>Financial measures</h3><p>Billed and collected on invoices are assigned to invoice month. Outstanding is billed minus collected as of December 31, 2025. Churned MRR is the sum of recurring monthly fees associated with cancelled subscriptions, not cumulative lost revenue.</p></div>
+        <div><h3>Interpretation</h3><p>Comparisons are descriptive, not causal. Unknown categories are retained, duplicate invoice records are removed, and no findings should be generalized to the actual Moroccan telecom market.</p></div>
+      </div>
+    </details>
+    <footer><span>SQL Server · Power BI · Interactive web edition</span><span>Original portfolio case study · Synthetic data</span></footer>
+  </main>
+  <noscript>This interactive dashboard requires JavaScript.</noscript>
+</body>
+</html>
