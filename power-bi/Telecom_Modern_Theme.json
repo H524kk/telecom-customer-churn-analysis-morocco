@@ -1,0 +1,140 @@
+{
+  "name": "Telecom Modern - Navy & Teal",
+  "dataColors": [
+    "#24548A",
+    "#0F9D87",
+    "#E15B64",
+    "#E6A23C",
+    "#7468C7",
+    "#38A8D4",
+    "#77899C",
+    "#A372B7",
+    "#357D91",
+    "#B3C3D4"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#162B42",
+  "foregroundNeutralSecondary": "#53677A",
+  "foregroundNeutralTertiary": "#6D8194",
+  "backgroundLight": "#E1E8F0",
+  "backgroundNeutral": "#DCE5EF",
+  "tableAccent": "#0F9D87",
+  "good": "#0F9D87",
+  "neutral": "#E6A23C",
+  "bad": "#E15B64",
+  "minimum": "#E8F2FA",
+  "center": "#91C7D2",
+  "maximum": "#24548A",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#162B42"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#162B42"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#253E57"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#53677A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "width": 1,
+            "radius": 10,
+            "color": {
+              "solid": {
+                "color": "#DCE5EF"
+              }
+            }
+          }
+        ],
+        "padding": [
+          {
+            "left": 10,
+            "top": 10,
+            "right": 10,
+            "bottom": 10
+          }
+        ],
+        "valueAxis": [
+          {
+            "showAxisTitle": false,
+            "gridlineStyle": "solid",
+            "gridlineColor": {
+              "solid": {
+                "color": "#E7EDF3"
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": "#53677A"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F1F5F9"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#DCE5EF"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{"show": false}],
+        "border": [{"show": false}],
+        "padding": [{"left": 0, "top": 0, "right": 0, "bottom": 0}]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{"show": false}],
+        "border": [{"show": false}],
+        "padding": [{"left": 2, "top": 2, "right": 2, "bottom": 2}]
+      }
+    }
+  }
+}
